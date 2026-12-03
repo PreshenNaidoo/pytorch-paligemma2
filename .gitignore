@@ -211,6 +211,13 @@ tempCodeRunnerFile.py
 # Ruff stuff:
 .ruff_cache/
 
+# Local checkpoint, experiments, and test data
+paligemma2_weights/
+tests/
+summarize_checkpoint_keys.py
+temp.py
+test_image1.jpg
+
 # PyPI configuration file
 .pypirc
 
