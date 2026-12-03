@@ -217,6 +217,7 @@ tests/
 summarize_checkpoint_keys.py
 temp.py
 test_image1.jpg
+test_image2.jpg
 
 # PyPI configuration file
 .pypirc
