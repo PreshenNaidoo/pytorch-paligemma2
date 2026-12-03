@@ -1,0 +1,21 @@
+[project]
+name = "pytorch-paligemma2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fire>=0.7.1",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "torch==2.11.0",
+    "transformers>=5.23.0",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
