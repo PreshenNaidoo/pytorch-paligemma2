@@ -152,8 +152,8 @@ class SiglipVisionEmbeddings(nn.Module):
         # Takes in [batch_size, channels, image_height, image_width] -> returns [batch_size, num_patches, embed_dim]
         # self.patch_embedding returns shape [batch_size, embed_dim, grid]
         # for 224×224 images and 14×14 patches: [batch_size, 1152, 16, 16]
-        patch_embeddings = self.patch_embedding(pixel_values)
-        patch_embeddings = patch_embeddings.flatten(start_dim=2).transpose(1, 2)
+        patch_embeddings = self.patch_embedding(pixel_values)                       # shape = [1, 1152, 16, 16]
+        patch_embeddings = patch_embeddings.flatten(start_dim=2).transpose(1, 2)    # shape = [1, 256, 1152]
         embeddings = patch_embeddings + self.position_embedding(self.position_ids)
         return embeddings
 

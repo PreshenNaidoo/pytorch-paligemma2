@@ -144,7 +144,10 @@ class Gemma2Attention(nn.Module):
         scores = queries @ keys.transpose(-2, -1) # out -> [batch_size, num_heads, seq_len, seq_len]
         scores = scores * self.scaling
 
-        # Softcapping
+        # Softcapping applies cap * tanh(score / cap) to each attention score.
+        # Small scores change little, while very large positive or negative
+        # scores approach +/-cap instead of growing without bound. This keeps
+        # the attention softmax from becoming too sharply concentrated.
         if self.attn_logit_softcapping is not None:
             scores = softcap(scores, self.attn_logit_softcapping)
 
