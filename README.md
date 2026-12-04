@@ -31,7 +31,7 @@ The project is configured to use PyTorch with CUDA 12.6. Adjust the PyTorch inde
 
 ### Model weights
 
-The target checkpoint is [`google/paligemma2-3b-pt-224`](https://huggingface.co/google/paligemma2-3b-pt-224). Accept the model terms on Hugging Face before downloading the weights.
+The target checkpoint is [`google/paligemma2-3b-pt-224`](https://huggingface.co/google/paligemma2-3b-pt-224). Accept the model terms on Hugging Face, then download the weights into `paligemma2_weights` at the repository root. For example, if the repository is at `/home/you/projects/pytorch-paligemma2`, the checkpoint files should be in `/home/you/projects/pytorch-paligemma2/paligemma2_weights`.
 
 ```bash
 hf auth login
