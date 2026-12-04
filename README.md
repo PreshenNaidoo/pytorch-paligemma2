@@ -4,6 +4,8 @@ A readable implementation of Google's [PaliGemma 2](https://arxiv.org/abs/2412.0
 
 The idea is simple: take an image and a text prompt, and follow the computation all the way from pixels to generated tokens. The vision encoder, language decoder and multimodal fusion are organised into separate PyTorch modules, without hiding the model architecture behind the Hugging Face model API.
 
+Easy to run in a debugger, so you can step through the code and see how the components fit together.
+
 
 ## Architecture
 
